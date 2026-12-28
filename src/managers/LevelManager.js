@@ -147,20 +147,10 @@ class LevelManager {
       this.music.pause();
    }
 
+   // tem de ser assíncrono: o relógio só pode começar no primeiro ciclo depois de carregar o nível
    getColors = async (numberOfColors) => {
       const colorService = new ColorService();
-
-      const colorsResponse = colorService.getColors(numberOfColors)
-         .then(response => {
-            return response.json().then(data => {
-               return data.colors;
-            })
-         })
-         .catch(error => {
-            console.log(error)
-         });
-
-      return await colorsResponse;
+      return colorService.getColors(numberOfColors);
    }
 
    shufflePositions(positions) {

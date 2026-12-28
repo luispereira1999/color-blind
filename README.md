@@ -2,7 +2,7 @@
 
 ## ⚡️ O que é o Color Blind?
 
-Um jogo 2D do género quebra-cabeça, para ser jogado diretamente no navegador em dispositivos desktop. Explora os 4 níveis de modo a ligar todas as luzes pela ordem certa sem o tempo acabar.
+Um jogo 2D do género quebra-cabeça, para ser jogado diretamente no navegador em dispositivos desktop. Explora os 5 níveis de modo a ligar todas as luzes pela ordem certa sem o tempo acabar.
 
 Color Blind é um jogo desenvolvido em ambiente Web com React.js.
 
