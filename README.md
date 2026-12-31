@@ -1,56 +1,79 @@
-<p align="center"><img width="425" src="http://luispereiralabs.com/assets/color-blind/page-cover.png" alt="Imagem de Apresentação"></p>
+<p align="center">
+  <a href="https://luispereiralabs.com/projetos/color-blind.html"><img src="https://luispereiralabs.com/assets/color-blind/page-cover.webp" alt="Capa do projeto Color Blind" width="100%"></a>
+</p>
 
-## ⚡️ O que é o Color Blind?
+<h1 align="center">Color Blind</h1>
 
-Um jogo 2D do género quebra-cabeça, para ser jogado diretamente no navegador em dispositivos desktop. Explora os 5 níveis de modo a ligar todas as luzes pela ordem certa sem o tempo acabar.
+<p align="center">Liga todas as lâmpadas pela ordem certa, antes que o tempo acabe.</p>
 
-Color Blind é um jogo desenvolvido em ambiente Web com React.js.
+<p align="center">
+  <a href="https://luispereira1999.itch.io/color-blind"><img src="https://img.shields.io/badge/Jogar_no_itch.io-b31ccf?style=for-the-badge&logo=itchdotio&logoColor=white" alt="Jogar no itch.io"></a>
+  <a href="https://luispereiralabs.com/projetos/color-blind.html"><img src="https://img.shields.io/badge/Ver_no_portfolio-392358?style=for-the-badge" alt="Ver no portfolio"></a>
+</p>
 
-> Esta não é um jogo oficializado no mercado, foi construida no âmbito académico de forma aumentar as nossas capacidades técnicas e interpessoais.
+<p align="center">
+  <img src="https://img.shields.io/badge/React-392358?logo=react&logoColor=03e9f4" alt="React">
+  <img src="https://img.shields.io/badge/JavaScript-392358?logo=javascript&logoColor=03e9f4" alt="JavaScript">
+  <img src="https://img.shields.io/badge/HTML-392358?logo=html5&logoColor=03e9f4" alt="HTML">
+  <img src="https://img.shields.io/badge/CSS-392358?logo=css&logoColor=03e9f4" alt="CSS">
+</p>
 
-## 💡 Pré-Requisitos
+## Sobre o projeto
 
-Para comerçar a usar o software localmente na sua máquina, basta instalar o [Node.js](https://nodejs.org/pt/download/prebuilt-installer).
+Color Blind é um jogo de quebra-cabeças 2D, para jogares no navegador do computador. Exploras 5 níveis e usas a tua inteligência e habilidade para decifrar a ordem das cores.
 
-## ⚙️ Instalação
+| Ano | 2022 |
+| :-- | :-- |
+| **Plataforma** | Web, no computador |
+| **Contexto** | Projeto universitário de Programação e Desenvolvimento Web, Licenciatura em Engenharia em Desenvolvimento de Jogos Digitais, Instituto Politécnico do Cávado e do Ave |
+| **Equipa** | Luís Pereira, Vânia Pereira |
 
-Para colocar o projeto a funcionar localmente na sua máquina basta:
+## Imagens
 
-1. Clonar o repositório.
+<p align="center">
+  <img src="https://luispereiralabs.com/assets/color-blind/1.webp" alt="Início de um nível" width="32%">
+  <img src="https://luispereiralabs.com/assets/color-blind/2.webp" alt="Porta de saída de um nível" width="32%">
+  <img src="https://luispereiralabs.com/assets/color-blind/3.webp" alt="Sala com uma lâmpada" width="32%">
+</p>
 
-2. Abrir a linha de comandos.
+## Controlos
 
-3. Ir para a pasta do projeto:
+| Ação | Tecla |
+| :-- | :-- |
+| Andar | <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> |
+| Interagir | <kbd>Espaço</kbd> |
+
+## Como executar
+
+Precisas do [Node.js](https://nodejs.org).
+
+1. Clona o repositório e instala as dependências:
+
    ```sh
-   cd "pasta_do_projeto"
-   ```
-
-4. Instalar todos os pacotes e dependências necessárias do projeto (apenas necessário uma vez quando se faz clone do repositório):
-   ```sh
+   git clone https://github.com/luispereira1999/color-blind.git
+   cd color-blind
    npm install
    ```
 
-5. Iniciar o servidor:
+2. Inicia o jogo e abre http://localhost:3000:
+
    ```sh
    npm start
    ```
 
-6. Abrir no browser:
-   ```sh
-   http://localhost:3000
-   ```
+## Estrutura
 
-## 👍 Contribuições
+O código está em `src/`:
 
-As contribuições são o que tornam a comunidade de código aberto um lugar incrível para aprender, inspirar e criar. Quaisquer contribuições que você faça são muito apreciadas.
+| Pasta | O que tem |
+| :-- | :-- |
+| `components/` | Menu e jogo, em React |
+| `managers/` | Níveis, mapa, câmara, teclado, animações e tempo |
+| `sprites/` | Jogador, lâmpadas, portas e inimigos |
+| `particles/` | Efeitos de partículas |
+| `services/` e `utils/` | Cores, colisões e interface |
+| `assets/` | Imagens, músicas e sons |
 
-Se você tiver uma sugestão de melhoria, por favor, faça fork do repositório e crie uma pull request. Ou pode simplesmente abrir um issue. Não se esqueça de dar uma estrela ao projeto! Obrigado mais uma vez!
+## Licença
 
-## ⭐️ Colaboradores
-
-- Luís Pereira
-- Vânia Pereira
-
-## ⚠️ Licença
-
-Ao contribuir para este projeto, você concorda com as políticas da licença [MIT](LICENSE).
+Código disponível com a licença [MIT](LICENSE).
